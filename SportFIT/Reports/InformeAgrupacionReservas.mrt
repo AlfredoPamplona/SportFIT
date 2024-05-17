@@ -25,7 +25,6 @@
           <value>hora_fin,System.TimeSpan</value>
         </Columns>
         <CommandTimeout>30</CommandTimeout>
-        <Dictionary isRef="1" />
         <Key>fc15a3b43f8b414aadb1b1f9a0b3f09f</Key>
         <Name>FuenteDeDatos2</Name>
         <NameInSource>MS SQL</NameInSource>
@@ -1050,10 +1049,10 @@ AABJRU5ErkJggg==</ImageBytes>
   </ReferencedAssemblies>
   <ReportAlias>Report</ReportAlias>
   <ReportAuthor>Alfredo Pamplona</ReportAuthor>
-  <ReportChanged>5/16/2024 8:02:46 PM</ReportChanged>
+  <ReportChanged>5/17/2024 9:03:48 PM</ReportChanged>
   <ReportCreated>5/14/2024 7:28:51 PM</ReportCreated>
   <ReportFile>C:\Users\Alfredo\Desktop\ALFREDO\GradoSuperior\TFG\SportFIT_App\SportFIT\SportFIT\Reports\InformeAgrupacionReservas.mrt</ReportFile>
-  <ReportGuid>31d598c9791440f69579e4d9f8018627</ReportGuid>
+  <ReportGuid>12f6ea2bb98d45a4a655b086182a4bd6</ReportGuid>
   <ReportName>Report</ReportName>
   <ReportUnit>Centimeters</ReportUnit>
   <ReportVersion>2024.2.5.0</ReportVersion>
